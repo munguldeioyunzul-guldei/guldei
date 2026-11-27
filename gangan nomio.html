@@ -1,0 +1,134 @@
+﻿
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Миний номын сан</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5eee4;
+            color: #3b2920;
+        }
+
+        header {
+            background: #573b2c;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background: #80604a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .book {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .book img {
+            width: 160px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #80553b;
+        }
+
+        footer {
+            background: #573b2c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .book {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📚 Миний номын сан</h1>
+    <p>Ном бол ертөнцийг харах цонх юм.</p>
+</header>
+
+<nav>
+    <a href="#home">Нүүр</a>
+    <a href="#books">Номууд</a>
+    <a href="#about">Бидний тухай</a>
+</nav>
+
+<div class="container" id="home">
+    <h2>Номын ертөнцөд тавтай морил!</h2>
+    <p>
+        Энэхүү website нь сонирхолтой номуудыг танилцуулж,
+        ном унших хүсэл эрмэлзлийг нэмэгдүүлэх зорилготой.
+    </p>
+
+    <h2 id="books">📖 Номын танилцуулга</h2>
+
+    <div class="book">
+        <img src="https://placehold.co/160x220/80604a/ffffff?text=Book+1" alt="Номын зураг">
+        <div>
+            <h2>Бяцхан ханхүү</h2>
+            <p><b>Зохиолч:</b> Антуан де Сент-Экзюпери</p>
+            <p>
+                Энэ ном нь нөхөрлөл, хайр, амьдралын үнэ цэнэ
+                болон хүний дотоод ертөнцийн тухай өгүүлдэг.
+            </p>
+        </div>
+    </div>
+
+    <div class="book">
+        <img src="https://placehold.co/160x220/80604a/ffffff?text=Book+2" alt="Номын зураг">
+        <div>
+            <h2>Алхимич</h2>
+            <p><b>Зохиолч:</b> Пауло Коэльо</p>
+            <p>
+                Мөрөөдлийнхөө төлөө аялалд гарсан хүүгийн
+                адал явдал, өөрийгөө олох замын тухай ном.
+            </p>
+        </div>
+    </div>
+
+    <h2 id="about">Бидний тухай</h2>
+    <p>
+        Бид ном унших дуртай хүн бүрт зориулан
+        энэхүү номын танилцуулгын сайтыг бүтээлээ.
+    </p>
+</div>
+
+<footer>
+    <p>© 2026 Миний номын сан | Бүх эрх хуулиар хамгаалагдсан.</p>
+</footer>
+
+</body>
+</html>
